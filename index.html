@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Monthsary 💙</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;500&display=swap" rel="stylesheet">
+
+<style>
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(-45deg, #0f2027, #203a43, #2c5364, #1e3c72);
+    background-size: 400% 400%;
+    animation: gradientBG 10s ease infinite;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    overflow: hidden;
+}
+
+/* Animated Background */
+@keyframes gradientBG {
+    0% {background-position: 0% 50%;}
+    50% {background-position: 100% 50%;}
+    100% {background-position: 0% 50%;}
+}
+
+/* Floating Flowers */
+.flower {
+    position: absolute;
+    font-size: 20px;
+    animation: floatFlowers 8s linear infinite;
+    opacity: 0.7;
+}
+
+@keyframes floatFlowers {
+    0% { transform: translateY(100vh) rotate(0deg); }
+    100% { transform: translateY(-10vh) rotate(360deg); }
+}
+
+/* Glass Card */
+.container {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(15px);
+    padding: 30px;
+    border-radius: 25px;
+    text-align: center;
+    color: white;
+    width: 370px;
+    box-shadow: 0 0 30px rgba(0, 198, 255, 0.5);
+    animation: fadeIn 2s ease;
+    position: relative;
+    z-index: 2;
+}
+
+/* Fade Animation */
+@keyframes fadeIn {
+    from {opacity: 0; transform: translateY(20px);}
+    to {opacity: 1; transform: translateY(0);}
+}
+
+/* Image */
+.container img {
+    width: 100%;
+    border-radius: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 0 20px rgba(0, 198, 255, 0.7);
+    transition: transform 0.5s ease;
+}
+
+.container img:hover {
+    transform: scale(1.05);
+}
+
+/* Title */
+h1 {
+    font-family: 'Great Vibes', cursive;
+    font-size: 40px;
+    color: #00c6ff;
+    margin: 10px 0;
+}
+
+/* Message */
+p {
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* Romantic 101 */
+.carved {
+    margin-top: 20px;
+    font-size: 55px;
+    font-family: 'Great Vibes', cursive;
+    color: #ffffff;
+    text-shadow: 
+        3px 3px 8px #000,
+        0 0 15px #00c6ff,
+        0 0 25px #00c6ff,
+        0 0 40px #00c6ff;
+    animation: glow 2s ease-in-out infinite alternate;
+}
+
+@keyframes glow {
+    from { text-shadow: 0 0 10px #00c6ff; }
+    to { text-shadow: 0 0 30px #00c6ff, 0 0 50px #00c6ff; }
+}
+
+.flowers {
+    font-size: 24px;
+    margin-top: 5px;
+}
+
+.footer {
+    margin-top: 15px;
+    font-size: 13px;
+    color: #cceeff;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- Floating Flower Emojis -->
+<div class="flower" style="left:10%;">🌸</div>
+<div class="flower" style="left:30%; animation-delay:2s;">🌷</div>
+<div class="flower" style="left:50%; animation-delay:4s;">🌹</div>
+<div class="flower" style="left:70%; animation-delay:1s;">🌺</div>
+<div class="flower" style="left:85%; animation-delay:3s;">🌸</div>
+
+<div class="container">
+
+    <img src="monthsary.jpg" alt="Our Monthsary Picture">
+
+    <h1>Happy Monthsary 💙</h1>
+
+    <p>
+        Every month with you feels like a beautiful chapter in my life.  
+        Thank you for your love, your smile, and the happiness you bring.  
+        I’m grateful for us, today and always.
+    </p>
+
+    <div class="carved">I LOVE U</div>
+    <div class="flowers">🌸🌷🌹🌺🌷🌸</div>
+
+    <div class="footer">
+        Forever yours ❤️
+    </div>
+
+</div>
+
+</body>
+</html>
